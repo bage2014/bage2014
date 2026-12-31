@@ -34,3 +34,4 @@
 ## 🔗 联系我
 
 - 🌐 [Github IO 主页](https://bage2014.github.io)
+- 📫 邮箱：[893542907@qq.com](mailto:893542907@qq.com)
